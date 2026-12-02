@@ -16,5 +16,3 @@ Live link: https://swapped1of1.netlify.app/
 - It's one HTML file with the CSS and JavaScript inside it. There's nothing to install.
 - The pictures are inside the file too, so it doesn't need other files.
 - The big title font is Climate Crisis. The handwriting font is Caveat. I wanted Pecita, but I didn't have the font file, so I used Caveat for now.
-- I built it with Claude, by telling it what I wanted and changing things one at a time.
-
